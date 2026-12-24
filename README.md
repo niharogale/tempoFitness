@@ -4,7 +4,7 @@ A mobile app for logging lifts and food as fast as you can say or type them.
 
 "Tempo" is a working name.
 
-**Status:** planning. There is no application code yet. See [docs/PROGRESS.md](docs/PROGRESS.md) for the current state.
+**Status:** early development. The app is a single placeholder screen. See [docs/PROGRESS.md](docs/PROGRESS.md) for the current state.
 
 ## The problem
 
@@ -34,19 +34,31 @@ The reasoning is in [docs/DECISIONS.md](docs/DECISIONS.md). It also shows which 
 
 ## Setup
 
-There is nothing to run yet. Setup commands will be added here in Milestone 1.1, when they exist and have been tested.
-
-Prerequisites for Milestone 1.1:
+You need:
 
 - Node.js 22.13 or newer (the minimum for Expo SDK 58)
 - A phone with Expo Go, or an Android emulator
+
+To run the app:
+
+```bash
+cd apps/mobile
+npm install
+npx expo start
+```
+
+Then scan the QR code with the phone's camera. The phone and computer must be on the same Wi-Fi network.
 
 Needed later:
 
 - Python 3.12 and [uv](https://docs.astral.sh/uv/) (Milestone 1.4)
 - Docker, for running Supabase locally (Milestone 3)
 
-**Working from WSL2:** the iOS simulator is not available, because it requires macOS. A physical phone usually cannot reach the Metro dev server through WSL2's default network, so expect to use `npx expo start --tunnel` or WSL's mirrored networking mode.
+**Working from WSL2:** the iOS simulator is not available, because it requires macOS. A phone can reach the dev server directly only if WSL uses mirrored networking and the Windows firewall allows it. Otherwise, use a tunnel, which needs a free Expo account:
+
+1. Run `npx expo login` once on the computer.
+2. Sign in to Expo Go on the phone with the same account.
+3. Run `npx expo start --tunnel`.
 
 ## Documentation
 

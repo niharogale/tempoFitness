@@ -84,6 +84,13 @@ P2 and P3 are also App Store requirements: see guidelines 5.1.1(v) and 5.1.2(i) 
 
 Barcode scanning is undecided (Q-09 in [DECISIONS.md](DECISIONS.md#open-questions)). Timed exercises such as planks are not in Milestone 1 and can be reconsidered afterwards.
 
+## Ideas for after the MVP
+
+These are not commitments, and no MVP work should be done for them. They depend on the cloud data from Milestone 3.
+
+- **A web app** for reviewing history and progress on a laptop.
+- **Asking questions about your own data**, such as "Why has my bench stalled?", in that web app. This is separate from logging, which stays free of chat. It would send personal history to an AI provider, so it needs its own consent. Figures in answers must come from queries, not from the model.
+
 ## Responsible design
 
 Calorie tracking can reinforce disordered eating, and part of the audience is college-aged. The app reports numbers in neutral language. It does not use shame, warning colors for eating "too much", or praise for eating less.

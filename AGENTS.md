@@ -61,7 +61,19 @@ These protect users' data and trust. Changing one requires a new entry in `docs/
 
 ## Commands
 
-None exist yet. Milestone 1.1 adds install, run, lint, type-check, and test commands here. List only commands that have been run successfully.
+Run these in `apps/mobile`. List only commands that have been run successfully.
+
+| Command | Purpose |
+| --- | --- |
+| `npm install` | Install dependencies |
+| `npx expo start` | Start the dev server |
+| `npm run typecheck` | Check types |
+| `npx expo-doctor` | Check that dependencies match the Expo SDK |
+| `npx expo install <package>` | Add a package at the version that fits the SDK. Use this instead of `npm install <package>` for Expo and React Native packages |
+
+Do not run `npm audit fix --force`. It can replace Expo with an incompatible version.
+
+Lint and test commands arrive in M1.1, step 3.
 
 ## Finishing a task
 

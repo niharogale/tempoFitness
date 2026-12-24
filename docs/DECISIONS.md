@@ -181,7 +181,7 @@ Each has a recommendation, but the owner decides.
 | Q-07 | Which LLM provider, and what monthly budget? | Compare two or three small, fast models on our own cases. Set a hard spending limit | M1.4 |
 | Q-08 | What does "verified" nutrition mean? | Avoid the word in the app and name the source. USDA's branded data comes from manufacturers, not USDA analysis | M4 |
 | Q-09 | Are packaged foods and barcodes in the MVP? | Decide from tester feedback after M3. Packaged food is common, but the dataset is about 3 GB | M4 |
-| Q-10 | How will sync work: built by us, or a sync service? | Research when M3 is next. With one user on one or two devices, "last write wins" may be enough | M3 |
+| Q-10 | How will sync work: built by us, or a sync service? | Research when M3 is next. With one user on one or two devices, "last write wins" may be enough. The choice must leave room for a web app that reads the same cloud data | M3 |
 | Q-11 | Can users set nutrition targets? | Yes, entered by the user. The app does not recommend any | M4 |
 | Q-12 | Which countries and minimum age at launch, and what privacy rules follow? | Start with one country and adults only. Get qualified legal advice before a public release | M3 |
 | Q-13 | Must every interpreted entry be confirmed before saving? | Yes in M1. Revisit with data: saving clear entries immediately, with undo, would be faster | After M1.4 |
