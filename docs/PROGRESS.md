@@ -4,7 +4,7 @@ Last updated: 2026-12-24
 
 ## Current state
 
-**M1.1 Foundation, step 2 of 6 done.** The Expo app exists in `apps/mobile` with one placeholder screen, and it opens on the owner's iPhone in Expo Go using `npx expo start --tunnel`.
+**M1.1 Foundation, step 3 of 6 awaiting its first CI run.** The Expo app exists in `apps/mobile` with one placeholder screen, and it opens on the owner's iPhone in Expo Go using `npx expo start --tunnel`. Type checks, linting with layer rules, formatting, and one screen test pass locally and on a clean copy.
 
 ## Completed
 
@@ -16,7 +16,7 @@ Last updated: 2026-12-24
 
 ## Next task
 
-**M1.1, step 3:** linting with the layer rules, tests, and CI. All steps and acceptance criteria are in [ROADMAP.md](ROADMAP.md#m11-foundation).
+**Finish M1.1, step 3:** confirm that CI passes on GitHub. Then step 4: the database connection, write helper, and migration runner. All steps and acceptance criteria are in [ROADMAP.md](ROADMAP.md#m11-foundation).
 
 ## Blockers
 
@@ -36,6 +36,6 @@ Checked on 2026-12-24, on WSL2.
 
 ## Known risks
 
-- **`npm audit` reports three moderate issues**, all from `minimatch` inside Expo's build tooling. The suggested fix would downgrade Expo to SDK 52, so we wait for an Expo update instead.
+- **`npm audit` reports known issues in development tools.** Three moderate ones come from `minimatch` inside Expo's build tooling, and the suggested fix would downgrade Expo to SDK 52. The rest, including four high ones from `parse5`, come from the test and lint tools. We wait for upstream updates.
 - **Data exists only on the phone until M3.** Removing the app removes the data. A basic export arrives in M1.2, but the app cannot restore from it.
 - **iOS voice testing will need more setup.** Installing a development build on a physical iPhone from WSL2 means using a cloud build service and a paid Apple Developer account. This affects M7, not M1.

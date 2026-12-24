@@ -67,13 +67,22 @@ Run these in `apps/mobile`. List only commands that have been run successfully.
 | --- | --- |
 | `npm install` | Install dependencies |
 | `npx expo start` | Start the dev server |
+| `npm run check` | Run everything CI runs. Do this before finishing a task |
 | `npm run typecheck` | Check types |
+| `npm run lint` | Check code problems and layer imports |
+| `npm run format` | Format the code |
+| `npm test` | Run tests. Add a path to run only some, such as `npm test -- src/domain` |
 | `npx expo-doctor` | Check that dependencies match the Expo SDK |
 | `npx expo install <package>` | Add a package at the version that fits the SDK. Use this instead of `npm install <package>` for Expo and React Native packages |
 
 Do not run `npm audit fix --force`. It can replace Expo with an incompatible version.
 
-Lint and test commands arrive in M1.1, step 3.
+Two settings in `package.json` are deliberate:
+
+- **The `react-dom` override** keeps an indirect dependency on the same version as React. Without it, npm picks a newer `react-dom` and installs fail.
+- **ESLint stays on version 9** until the plugins in `eslint-config-expo` support version 10.
+
+Tests sit next to the code they cover, as `name.test.ts`. Screen tests go in `src/__tests__/`, because Expo Router treats files in `src/app/` as screens.
 
 ## Finishing a task
 
